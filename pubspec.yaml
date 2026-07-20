@@ -22,7 +22,7 @@ dependencies:
   # Localization
   flutter_localizations:
     sdk: flutter
-  intl: ^0.18.1
+  intl: ^0.19.0
 
   # Database (Offline First)
   drift: ^2.14.0
